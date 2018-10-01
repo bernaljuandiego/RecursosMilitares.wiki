@@ -1,0 +1,1 @@
+![](https://www.lucidchart.com/publicSegments/view/d62e8519-aab0-4bc4-8775-07af57b6c3f2/image.jpeg)
